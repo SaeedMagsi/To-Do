@@ -1,0 +1,6 @@
+{
+  "name": "Daylist — Simple To-Do",
+  "description": "A calm, fast to-do list for organizing daily tasks, due dates, and personal lists.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
